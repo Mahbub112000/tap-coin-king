@@ -613,7 +613,7 @@ export const SPRITE_META: Record<
     otherFps: 10,
     contentBox: { x: 41, y: 47, width: 431, height: 422 },
     anchor: 'center',
-    idlePath: '/tap-coin-king/assets/images/auto_tapper_gear_idle.png?v=3',
+    idlePath: '/tap-coin-king/assets/images/silver_tap_coin_idle.png?v=3',
     otherPath: '/tap-coin-king/assets/images/auto_tapper_gear_other.png?v=3',
   },
 };
@@ -638,7 +638,7 @@ export const ASSETS_MANIFEST: Record<string, string> = {
   crown_level_badge_other: '/tap-coin-king/assets/images/crown_level_badge_other.png?v=3',
   lightning_pack_icon_idle: '/tap-coin-king/assets/images/lightning_pack_icon_idle.png?v=3',
   lightning_pack_icon_other: '/tap-coin-king/assets/images/lightning_pack_icon_other.png?v=3',
-  auto_tapper_gear_idle: '/tap-coin-king/assets/images/auto_tapper_gear_idle.png?v=3',
+  auto_tapper_gear_idle: '/tap-coin-king/assets/images/silver_tap_coin_idle.png?v=3',
   auto_tapper_gear_other: '/tap-coin-king/assets/images/auto_tapper_gear_other.png?v=3',
 };
 
