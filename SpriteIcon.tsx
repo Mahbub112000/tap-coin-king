@@ -1,14 +1,10 @@
-import React,{useState} from 'react';
-export function SpriteIcon(props:any){
- const name=props.name||'';const size=props.size||24;const className=props.className||'';const style=props.style||{};
- const [err,setErr]=useState(0);
- const big=size>=110||name.indexOf('tap_coin')>=0;
- const logo=!big&&(name.indexOf('logo')>=0||name.indexOf('crown')>=0||name.indexOf('coin')>=0);
- const px=big?size:(logo?Math.round(size*2.5):size);
- const files=big?['silver_tap_coin.png']:[name+'.png','silver_tap_coin.png'];
-const src='/tap-coin-king/assets/images/'+name.replace('.png','')+'.png';
- const cls=className.split(' ').filter((c:string)=>c.indexOf('w-')!==0&&c.indexOf('h-')!==0).join(' ');
- const st=Object.assign({width:px,height:px,objectFit:'contain',filter:big?'sepia(1) saturate(4) hue-rotate(5deg) brightness(1.1)':undefined},style);
- return <img src={src} alt="" draggable={false} onError={()=>setErr(err+1)} className={cls} style={st}/>;
+import React from 'react';
+export default function SpriteIcon({config,className,style,...rest}:any){
+  let raw = typeof config==='string' ? config : (config?.src||config?.image||config?.url||config?.idle||'');
+  let file = String(raw).split('/').pop() || 'silver_tap_coin_idle.png';
+  if(!file.endsWith('.png')) file='silver_tap_coin_idle.png';
+  const src = import.meta.env.BASE_URL + 'assets/images/' + file;
+  return <img src={src} alt="" draggable={false} className={className}
+    style={{width:'100%',height:'100%',objectFit:'contain',display:'block',...style}} {...rest}/>;
 }
-export default SpriteIcon;
+export { SpriteIcon };
