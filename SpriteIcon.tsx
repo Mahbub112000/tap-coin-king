@@ -5,6 +5,6 @@ export default function SpriteIcon({config,className,style,...rest}:any){
   if(!file.endsWith('.png')) file='silver_tap_coin_idle.png';
   const src = import.meta.env.BASE_URL + 'assets/images/' + file;
   return <img src={src} alt="" draggable={false} className={className}
-    style={{width:'100%',height:'100%',objectFit:'contain',display:'block',...style}} {...rest}/>;
+    style={{width:'260px',height:'260px',objectFit:'contain',display:'block',...style}} {...rest}/>;
 }
 export { SpriteIcon };
