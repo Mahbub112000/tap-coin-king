@@ -1,0 +1,1 @@
+{"name":"tap-coin-king","private":true,"version":"1.0.0","type":"module","scripts":{"dev":"vite","build":"vite build"},"dependencies":{"react":"latest","react-dom":"latest","firebase":"latest","lucide-react":"latest"},"devDependencies":{"vite":"latest","@vitejs/plugin-react":"latest","tailwindcss":"latest","@tailwindcss/vite":"latest","typescript":"latest"}}
