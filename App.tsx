@@ -4021,7 +4021,7 @@ export default function App() {
             title="Virtual Coin Balance">
             {assets['coin_small_icon'] ? (
               <img
-                src="assets/images/coin_small_icon.png"
+                src="/tap-coin-king/assets/images/coin_small_icon.png?v=3"
                 alt=""
                 className="w-3.5 h-3.5 sm:w-4 sm:h-4 object-contain shrink-0"
               />
@@ -4257,7 +4257,7 @@ export default function App() {
                   <span className="flex items-center gap-1 text-cyan-300 uppercase tracking-wider">
                     {assets['energy_bolt_icon'] ? (
                       <img
-                        src="assets/images/energy_bolt_icon.png"
+                        src="/tap-coin-king/assets/images/energy_bolt_icon.png?v=3"
                         alt=""
                         className="w-2.5 h-4 object-contain shrink-0"
                       />
@@ -4432,7 +4432,7 @@ export default function App() {
                     <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-amber-400/12 border border-amber-400/35 whitespace-nowrap">
                       {assets['coin_small_icon'] ? (
                         <img
-                          src="assets/images/coin_small_icon.png"
+                          src="/tap-coin-king/assets/images/coin_small_icon.png?v=3"
                           alt=""
                           className="w-4 h-4 object-contain shrink-0"
                         />
@@ -4588,7 +4588,7 @@ export default function App() {
                               <div className="w-12 h-12 rounded-xl bg-amber-400/10 border border-amber-400/30 flex items-center justify-center shrink-0">
                                 {assets['coin_small_icon'] ? (
                                   <img
-                                    src="assets/images/coin_small_icon.png"
+                                    src="/tap-coin-king/assets/images/coin_small_icon.png?v=3"
                                     alt=""
                                     className="w-8 h-8 object-contain"
                                   />
@@ -4682,7 +4682,7 @@ export default function App() {
                               <div className="w-12 h-12 rounded-xl bg-cyan-400/10 border border-cyan-400/30 flex items-center justify-center shrink-0">
                                 {assets['energy_bolt_icon'] ? (
                                   <img
-                                    src="assets/images/energy_bolt_icon.png"
+                                    src="/tap-coin-king/assets/images/energy_bolt_icon.png?v=3"
                                     alt=""
                                     className="w-5 h-8 object-contain"
                                   />
@@ -4951,7 +4951,7 @@ export default function App() {
                             assets['coin_small_icon'] ? (
                             <div className="w-8 h-9 rounded-lg bg-[#161b26] border border-amber-400/25 flex items-center justify-center shrink-0">
                               <img
-                                src="assets/images/coin_small_icon.png"
+                                src="/tap-coin-king/assets/images/coin_small_icon.png?v=3"
                                 alt=""
                                 className="w-5 h-5 object-contain"
                               />
@@ -4960,7 +4960,7 @@ export default function App() {
                             assets['energy_bolt_icon'] ? (
                             <div className="w-8 h-9 rounded-lg bg-[#161b26] border border-cyan-400/25 flex items-center justify-center shrink-0">
                               <img
-                                src="assets/images/energy_bolt_icon.png"
+                                src="/tap-coin-king/assets/images/energy_bolt_icon.png?v=3"
                                 alt=""
                                 className="w-3.5 h-5 object-contain"
                               />
@@ -5352,7 +5352,7 @@ export default function App() {
                     <div className="flex items-center gap-1.5">
                       {assets['coin_small_icon'] && (
                         <img
-                          src="assets/images/coin_small_icon.png"
+                          src="/tap-coin-king/assets/images/coin_small_icon.png?v=3"
                           alt=""
                           className="w-4 h-4 object-contain"
                         />
@@ -6051,7 +6051,7 @@ export default function App() {
                     <div className="flex items-center justify-end gap-1 min-w-0">
                       {assets['coin_small_icon'] && (
                         <img
-                          src="assets/images/coin_small_icon.png"
+                          src="/tap-coin-king/assets/images/coin_small_icon.png?v=3"
                           alt=""
                           className="w-3.5 h-3.5 object-contain shrink-0"
                         />
