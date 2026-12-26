@@ -3559,7 +3559,7 @@ export default function App() {
 
     const activeRenderer = skinRenderersRef.current?.[equippedSkinRef.current];
     const primaryAsset =
-      assets[`${skin.spriteKey}_idle`] || assets[`${skin.spriteKey}_other`];
+      (assets?.[`${skin.spriteKey}_idle`]||`assets/images/${skin.spriteKey}_idle.png`) || (assets?.[`${skin.spriteKey}_other`]||`assets/images/${skin.spriteKey}_other.png`);
     if (activeRenderer && primaryAsset && primaryAsset.complete && primaryAsset.naturalWidth > 0) {
       activeRenderer.draw(
         ctx,
